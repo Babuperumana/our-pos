@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Our Pos</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_pos">Billing</string>
+    <string name="nav_inventory">Stock</string>
+    <string name="nav_parties">Parties</string>
+    <string name="nav_more">More</string>
+
+    <!-- Dashboard -->
+    <string name="today_sales">Today Sales</string>
+    <string name="today_profit">Today Profit</string>
+    <string name="orders_count">Orders</string>
+    <string name="low_stock">Low Stock</string>
+    <string name="pending_credit">Customer Due</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="new_bill">New Bill</string>
+    <string name="add_product">Add Product</string>
+    <string name="new_purchase">Purchase</string>
+    <string name="returns_title">Returns</string>
+    <string name="expenses_title">Expenses</string>
+    <string name="reports_title">Reports &amp; P&amp;L</string>
+    <string name="recent_bills">Recent Bills</string>
+    <string name="no_bills_yet">No bills yet. Start billing from the Billing tab.</string>
+
+    <!-- POS Billing -->
+    <string name="search_products_hint">Search name, SKU or scan barcode…</string>
+    <string name="all_categories">All</string>
+    <string name="parked_bills">Parked</string>
+    <string name="checkout">Checkout</string>
+    <string name="cart_empty">Cart is empty</string>
+    <string name="items_label">items</string>
+    <string name="walk_in_customer">Walk-in Customer</string>
+    <string name="select_customer">Select Customer</string>
+    <string name="discount_percent">Discount %</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="tax_gst">Tax / GST</string>
+    <string name="grand_total">Grand Total</string>
+    <string name="payment_mode">Payment Mode</string>
+    <string name="cash">Cash</string>
+    <string name="upi">UPI</string>
+    <string name="card">Card</string>
+    <string name="credit">Credit</string>
+    <string name="amount_received">Amount Received</string>
+    <string name="change_due">Change</string>
+    <string name="park_bill">Hold / Park</string>
+    <string name="complete_sale">Complete Bill</string>
+    <string name="scan_upi_qr">Scan &amp; Pay via UPI</string>
+    <string name="set_upi_hint">Set your UPI ID in Settings to generate dynamic QR codes.</string>
+    <string name="bill_completed">Bill Saved</string>
+    <string name="print_receipt">Print Thermal</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="share_whatsapp">Share Text</string>
+    <string name="done">Done</string>
+
+    <!-- Inventory -->
+    <string name="low_stock_only">Low Stock Only</string>
+    <string name="manage_categories">Categories</string>
+    <string name="import_csv">Import CSV</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="stock_history">Stock History</string>
+    <string name="product_name">Product Name *</string>
+    <string name="sku_code">SKU</string>
+    <string name="barcode_label">Barcode / QR</string>
+    <string name="category_label">Category</string>
+    <string name="unit_label">Unit</string>
+    <string name="cost_price">Cost Price</string>
+    <string name="selling_price">Selling Price *</string>
+    <string name="mrp_label">MRP</string>
+    <string name="tax_percent">Tax / GST %</string>
+    <string name="stock_qty">Current Stock</string>
+    <string name="low_stock_alert">Low Stock Alert At</string>
+    <string name="pick_image">Pick Image</string>
+    <string name="adjust_stock">Adjust Stock</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Parties -->
+    <string name="customers">Customers</string>
+    <string name="suppliers">Suppliers</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="add_supplier">Add Supplier</string>
+    <string name="name_required">Name *</string>
+    <string name="phone">Phone</string>
+    <string name="email">Email</string>
+    <string name="address">Address</string>
+    <string name="gstin">GSTIN / Tax ID</string>
+    <string name="receive_payment">Receive Payment</string>
+    <string name="pay_supplier">Pay Supplier</string>
+
+    <!-- More / Sub-screens -->
+    <string name="sales_history">Sales &amp; Parked Bills</string>
+    <string name="purchases_refill">Purchases &amp; Stock Refill</string>
+    <string name="sales_purchase_returns">Sales &amp; Purchase Returns</string>
+    <string name="shop_expenses">Shop Expenses</string>
+    <string name="store_printer_settings">Store, Printer &amp; Backup</string>
+    <string name="store_profile">Store Profile</string>
+    <string name="store_name">Store Name</string>
+    <string name="tagline">Tagline</string>
+    <string name="upi_id">Merchant UPI ID (e.g. name@upi)</string>
+    <string name="upi_name">UPI Payee Name</string>
+    <string name="currency_symbol">Currency Symbol</string>
+    <string name="tax_inclusive">Prices Include Tax / GST</string>
+    <string name="receipt_footer">Receipt Footer Message</string>
+    <string name="printer_setup">Thermal Printer (58mm / 80mm)</string>
+    <string name="printer_type">Connection Type</string>
+    <string name="printer_address">Printer MAC / IP Address</string>
+    <string name="printer_port">WiFi Port (default 9100)</string>
+    <string name="paper_width">Paper Width</string>
+    <string name="auto_print">Auto-Print After Checkout</string>
+    <string name="print_upi_qr">Print UPI QR on Thermal Bill</string>
+    <string name="test_print">Test Print</string>
+    <string name="pick_bt_printer">Select Paired Bluetooth Printer</string>
+    <string name="language_label">App Language</string>
+    <string name="backup_restore">Offline Backup &amp; Restore</string>
+    <string name="backup_db">Export Full Backup (.db)</string>
+    <string name="restore_db">Restore Backup (.db)</string>
+    <string name="export_sales_csv">Export Sales CSV</string>
+    <string name="today">Today</string>
+    <string name="this_week">7 Days</string>
+    <string name="this_month">This Month</string>
+    <string name="all_time">All Time</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="raster_print">Raster Mode (Malayalam &amp; QR)</string>
+    <string name="check_esp32_status">Check ESP32 Printer Status</string>
+    <string name="open_cash_drawer">Open Cash Drawer</string>
+</resources>

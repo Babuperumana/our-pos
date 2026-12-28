@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Our Pos</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">ഹോം</string>
+    <string name="nav_pos">ബില്ലിംഗ്</string>
+    <string name="nav_inventory">സ്റ്റോക്ക്</string>
+    <string name="nav_parties">കക്ഷികൾ</string>
+    <string name="nav_more">കൂടുതൽ</string>
+
+    <!-- Dashboard -->
+    <string name="today_sales">ഇന്നത്തെ വിൽപ്പന</string>
+    <string name="today_profit">ഇന്നത്തെ ലാഭം</string>
+    <string name="orders_count">ബില്ലുകൾ</string>
+    <string name="low_stock">കുറഞ്ഞ സ്റ്റോക്ക്</string>
+    <string name="pending_credit">കിട്ടാനുള്ള തുക</string>
+    <string name="quick_actions">വേഗത്തിലുള്ള സേവനങ്ങൾ</string>
+    <string name="new_bill">പുതിയ ബിൽ</string>
+    <string name="add_product">പുതിയ ഉൽപ്പന്നം</string>
+    <string name="new_purchase">പർച്ചേസ്</string>
+    <string name="returns_title">റിട്ടേണുകൾ</string>
+    <string name="expenses_title">ചെലവുകൾ</string>
+    <string name="reports_title">റിപ്പോർട്ട് &amp; ലാഭനഷ്ടം</string>
+    <string name="recent_bills">സമീപകാല ബില്ലുകൾ</string>
+    <string name="no_bills_yet">ബില്ലുകൾ ഒന്നുമില്ല. ബില്ലിംഗ് ടാബിൽ നിന്ന് തുടങ്ങുക.</string>
+
+    <!-- POS Billing -->
+    <string name="search_products_hint">പേര്, SKU അല്ലെങ്കിൽ ബാർകോഡ്…</string>
+    <string name="all_categories">എല്ലാം</string>
+    <string name="parked_bills">ഹോൾഡ് ബിൽ</string>
+    <string name="checkout">പേയ്മെന്റ്</string>
+    <string name="cart_empty">കാർട്ട് ശൂന്യമാണ്</string>
+    <string name="items_label">ഇനങ്ങൾ</string>
+    <string name="walk_in_customer">സാധാരണ ഉപഭോക്താവ്</string>
+    <string name="select_customer">ഉപഭോക്താവിനെ തിരഞ്ഞെടുക്കുക</string>
+    <string name="discount_percent">ഡിസ്കൗണ്ട് %</string>
+    <string name="subtotal">ആകെ തുക</string>
+    <string name="discount">ഡിസ്കൗണ്ട്</string>
+    <string name="tax_gst">നികുതി / GST</string>
+    <string name="grand_total">മൊത്തം തുക</string>
+    <string name="payment_mode">പേയ്മെന്റ് രീതി</string>
+    <string name="cash">പണം</string>
+    <string name="upi">UPI</string>
+    <string name="card">കാർഡ്</string>
+    <string name="credit">കടം</string>
+    <string name="amount_received">ലഭിച്ച തുക</string>
+    <string name="change_due">ബാക്കി തുക</string>
+    <string name="park_bill">ഹോൾഡ് ചെയ്യുക</string>
+    <string name="complete_sale">ബിൽ സേവ് ചെയ്യുക</string>
+    <string name="scan_upi_qr">UPI വഴി സ്കാൻ ചെയ്ത് അടയ്ക്കുക</string>
+    <string name="set_upi_hint">ഡൈനാമിക് QR കോഡിനായി സെറ്റിംഗ്സിൽ UPI ID നൽകുക.</string>
+    <string name="bill_completed">ബിൽ സേവ് ചെയ്തു</string>
+    <string name="print_receipt">തെർമൽ പ്രിന്റ്</string>
+    <string name="share_pdf">PDF അയയ്ക്കുക</string>
+    <string name="share_whatsapp">ടെക്സ്റ്റ് അയയ്ക്കുക</string>
+    <string name="done">ശരി</string>
+
+    <!-- Inventory -->
+    <string name="low_stock_only">കുറഞ്ഞ സ്റ്റോക്ക് മാത്രം</string>
+    <string name="manage_categories">വിഭാഗങ്ങൾ</string>
+    <string name="import_csv">CSV ഇറക്കുമതി</string>
+    <string name="export_csv">CSV കയറ്റുമതി</string>
+    <string name="stock_history">സ്റ്റോക്ക് ചരിത്രം</string>
+    <string name="product_name">ഉൽപ്പന്നത്തിന്റെ പേര് *</string>
+    <string name="sku_code">SKU</string>
+    <string name="barcode_label">ബാർകോഡ് / QR</string>
+    <string name="category_label">വിഭാഗം</string>
+    <string name="unit_label">യൂണിറ്റ്</string>
+    <string name="cost_price">വാങ്ങിയ വില</string>
+    <string name="selling_price">വിൽക്കുന്ന വില *</string>
+    <string name="mrp_label">MRP</string>
+    <string name="tax_percent">നികുതി / GST %</string>
+    <string name="stock_qty">നിലവിലെ സ്റ്റോക്ക്</string>
+    <string name="low_stock_alert">കുറഞ്ഞ സ്റ്റോക്ക് മുന്നറിയിപ്പ്</string>
+    <string name="pick_image">ചിത്രം തിരഞ്ഞെടുക്കുക</string>
+    <string name="adjust_stock">സ്റ്റോക്ക് ക്രമീകരിക്കുക</string>
+    <string name="save">സേവ് ചെയ്യുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+    <string name="delete">നീക്കം ചെയ്യുക</string>
+
+    <!-- Parties -->
+    <string name="customers">ഉപഭോക്താക്കൾ</string>
+    <string name="suppliers">വിതരണക്കാർ</string>
+    <string name="add_customer">പുതിയ ഉപഭോക്താവ്</string>
+    <string name="add_supplier">പുതിയ വിതരണക്കാരൻ</string>
+    <string name="name_required">പേര് *</string>
+    <string name="phone">ഫോൺ</string>
+    <string name="email">ഇമെയിൽ</string>
+    <string name="address">വിലാസം</string>
+    <string name="gstin">GSTIN / ടാക്സ് നമ്പർ</string>
+    <string name="receive_payment">തുക സ്വീകരിക്കുക</string>
+    <string name="pay_supplier">വിതരണക്കാരന് നൽകുക</string>
+
+    <!-- More / Sub-screens -->
+    <string name="sales_history">വിൽപ്പന &amp; ഹോൾഡ് ബില്ലുകൾ</string>
+    <string name="purchases_refill">പർച്ചേസ് &amp; സ്റ്റോക്ക് നിറയ്ക്കൽ</string>
+    <string name="sales_purchase_returns">സെയിൽസ് &amp; പർച്ചേസ് റിട്ടേൺ</string>
+    <string name="shop_expenses">കടയിലെ ചെലവുകൾ</string>
+    <string name="store_printer_settings">കട, പ്രിന്റർ &amp; ബാക്കപ്പ്</string>
+    <string name="store_profile">കടയുടെ വിവരങ്ങൾ</string>
+    <string name="store_name">കടയുടെ പേര്</string>
+    <string name="tagline">ടാഗ്‌ലൈൻ</string>
+    <string name="upi_id">UPI ID (ഉദാ: name@upi)</string>
+    <string name="upi_name">UPI സ്വീകർത്താവിന്റെ പേര്</string>
+    <string name="currency_symbol">കറൻസി ചിഹ്നം</string>
+    <string name="tax_inclusive">വിലയിൽ GST ഉൾപ്പെടുന്നു</string>
+    <string name="receipt_footer">ബില്ലിന് താഴെയുള്ള സന്ദേശം</string>
+    <string name="printer_setup">തെർമൽ പ്രിന്റർ (58mm / 80mm)</string>
+    <string name="printer_type">കണക്ഷൻ രീതി</string>
+    <string name="printer_address">പ്രിന്റർ MAC / IP വിലാസം</string>
+    <string name="printer_port">WiFi പോർട്ട് (9100)</string>
+    <string name="paper_width">പേപ്പർ വീതി</string>
+    <string name="auto_print">ബിൽ ചെയ്ത ഉടൻ പ്രിന്റ് ചെയ്യുക</string>
+    <string name="print_upi_qr">ബില്ലിൽ UPI QR പ്രിന്റ് ചെയ്യുക</string>
+    <string name="test_print">ടെസ്റ്റ് പ്രിന്റ്</string>
+    <string name="pick_bt_printer">ബ്ലൂടൂത്ത് പ്രിന്റർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="language_label">ആപ്പ് ഭാഷ</string>
+    <string name="backup_restore">ഓഫ്‌ലൈൻ ബാക്കപ്പ് &amp; റീസ്റ്റോർ</string>
+    <string name="backup_db">ബാക്കപ്പ് എക്സ്പോർട്ട് (.db)</string>
+    <string name="restore_db">ബാക്കപ്പ് റീസ്റ്റോർ (.db)</string>
+    <string name="export_sales_csv">സെയിൽസ് CSV എക്സ്പോർട്ട്</string>
+    <string name="today">ഇന്ന്</string>
+    <string name="this_week">7 ദിവസം</string>
+    <string name="this_month">ഈ മാസം</string>
+    <string name="all_time">എല്ലാം</string>
+    <string name="export_pdf">PDF എക്സ്പോർട്ട്</string>
+    <string name="raster_print">റാസ്റ്റർ പ്രിന്റ് (മലയാളം &amp; QR)</string>
+    <string name="check_esp32_status">ESP32 പ്രിന്റർ സ്റ്റാറ്റസ് പരിശോധിക്കുക</string>
+    <string name="open_cash_drawer">ക്യാഷ് ഡ്രോയർ തുറക്കുക</string>
+</resources>

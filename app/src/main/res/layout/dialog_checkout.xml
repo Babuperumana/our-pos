@@ -83,26 +83,26 @@
             app:selectionRequired="true">
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_cash"
-                style="@style/Widget.Material3.Chip.Choice"
+                style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:checked="true"
                 android:text="@string/cash" />
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_upi"
-                style="@style/Widget.Material3.Chip.Choice"
+                style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/upi" />
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_card"
-                style="@style/Widget.Material3.Chip.Choice"
+                style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/card" />
             <com.google.android.material.chip.Chip
                 android:id="@+id/chip_credit"
-                style="@style/Widget.Material3.Chip.Choice"
+                style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/credit" />
